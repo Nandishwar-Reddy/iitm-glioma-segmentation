@@ -1,0 +1,9 @@
+# SHA-256 Checksums of Final Model Weights (weights *.pt are excluded from git; verify locally)
+#
+# Format: <sha256>  <original_path>  (<role>, <size_bytes> bytes)
+
+36dcd77c527899e862278e6ab810e1e408f2f182579f765eeff6c441b553d42b  runs/big/last.pt  (Round 2 Ensemble Member 1: ResUNet3D base=32 in_ch=6 iter=30000, 470710369 bytes)
+1523ef75c4a14016545cbdbf773b89040d2e53b18daf468d3b3396c4f81949b6  runs/gc/best.pt  (Round 2 Ensemble Member 2: ResUNetGC base=24 in_ch=6 best val, 55872349 bytes)
+2acf1d1084caea88756ab8c9bc89d10611dbbd9714746b3c9949d1755c1106f2  runs/NEWRUN/best.pt  (Round 2 Ensemble Member 3 [big2]: ResUNet3D base=32 in_ch=6 best val @ iter=20000, 156894121 bytes)
+1b8646b9d235201b05e2937cdf41c2b4362313779bed9c4067683dd4ba616952  runs/robust1/best_ema.pt  (Finals Robust Model 1: ResUNet3D base=32 in_ch=10 EMA, 156904109 bytes)
+5a43518f241c78339836c50e53cb5314beb275d49b7cba384a9417bf187093fd  runs/robust2/best_ema.pt  (Finals Robust Model 2: ResUNet3D base=32 in_ch=10 EMA, 156904109 bytes)

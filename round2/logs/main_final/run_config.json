@@ -1,0 +1,32 @@
+{
+  "pack_root": "/kaggle/input/datasets/nandishwarreddy07/iitm-glioma-pack-v1/pack",
+  "out_dir": "/kaggle/working/runs/main",
+  "patch_size": [
+    128,
+    128,
+    128
+  ],
+  "batch_size": 2,
+  "num_workers": 4,
+  "patches_per_load": 4,
+  "total_iters": 40000,
+  "warmup_iters": 200,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "grad_clip": 12.0,
+  "val_every": 2000,
+  "val_cases": 12,
+  "ckpt_every": 500,
+  "max_minutes": 200.0,
+  "use_checkpointing": false,
+  "benchmark": false,
+  "benchmark_small": false,
+  "seed": 42,
+  "amp": true,
+  "resume": true,
+  "allow_cpu": false,
+  "python_version": "3.13.16",
+  "torch_version": "2.11.0+cu130",
+  "cuda_version": "13.0",
+  "gpu_name": "Tesla T4"
+}

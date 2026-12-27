@@ -1,0 +1,24 @@
+# Model weights, caches, and volumetric MRI files
+*.pt
+*.pth
+*.npz
+*.npy
+*.nii
+*.nii.gz
+*.pkl
+*.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Local runtime outputs & OS clutter
+runs/
+cache/
+pack/
+participants/
+.DS_Store
+Thumbs.db
